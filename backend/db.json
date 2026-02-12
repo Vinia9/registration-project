@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "id": "00a6",
+      "name": "Megha Kumari",
+      "email": "megha@gmail.com",
+      "phone": "7894561230",
+      "password": "Abcd@321",
+      "state": "Karnataka",
+      "gender": "Female",
+      "address": "Flat no: 4RD, 3rd floor, near Apollo Hospital, Bengaluru, Karnataka"
+    },
+    {
+      "id": "47e0",
+      "name": "Anish",
+      "email": "anish@gmail.com",
+      "phone": "7894567890",
+      "password": "Hello@123",
+      "state": "Odisha",
+      "gender": "Male",
+      "address": "Plot no: 77F, ground floor, Bhubaneswar, Odisha"
+    }
+  ],
+  "states": [
+    {
+      "id": "1",
+      "name": "Odisha"
+    },
+    {
+      "id": "2",
+      "name": "Telangana"
+    },
+    {
+      "id": "3",
+      "name": "Karnataka"
+    },
+    {
+      "id": "4",
+      "name": "Bihar"
+    },
+    {
+      "id": "5",
+      "name": "West Bengal"
+    }
+  ]
+}
